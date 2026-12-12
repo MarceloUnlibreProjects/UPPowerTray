@@ -10,7 +10,7 @@ Windows 10 / 11 &nbsp; · &nbsp; v2.2.0 &nbsp; · &nbsp; C# / Windows Forms &nbs
 
 **English** &nbsp; | &nbsp; [Português](README.pt-BR.md)
 
-[**Download for Windows ↓**](docs/downloads/UPPowerTray.exe?raw=true) &nbsp; · &nbsp; [Interactive guide](https://marcelounlibreprojects.github.io/UPPowerTray/) &nbsp; · &nbsp; [Report an issue](https://github.com/MarceloUnlibreProjects/UPPowerTray/issues)
+[**Download for Windows ↓**](docs/downloads/UPPowerTray.exe?raw=true) &nbsp; · &nbsp; [Interactive guide](https://powertray.unlibreprojects.com/) &nbsp; · &nbsp; [Report an issue](https://github.com/MarceloUnlibreProjects/UPPowerTray/issues)
 
 ![Settings with three plans selected](docs/assets/settings-en.png)
 
