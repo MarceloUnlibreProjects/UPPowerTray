@@ -1,0 +1,13 @@
+.qa/
+GamingTray.exe
+/UPPowerTray.exe
+*.new.exe
+*.pdb
+*.user
+.vs/
+bin/
+obj/
+node_modules/
+*.zip
+Thumbs.db
+Desktop.ini

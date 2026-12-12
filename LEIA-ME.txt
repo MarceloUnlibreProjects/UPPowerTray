@@ -1,0 +1,91 @@
+﻿UP POWERTRAY 2.2
+
+Windows 10 e 11 • C# / Windows Forms • .NET Framework 4.x
+
+Para usar ou distribuir, basta o UPPowerTray.exe. Coloque-o em uma pasta fixa
+e abra essa cópia pelo Explorador de Arquivos. O programa funciona offline.
+
+CREDITS / CRÉDITOS
+
+Unlibre Projects • https://github.com/MarceloUnlibreProjects
+Open Credits and select GitHub to visit the developer profile in your browser.
+Clique em Créditos e depois em GitHub para abrir o perfil no navegador.
+
+UPGRADING / ATUALIZAÇÃO
+
+Save pending changes and exit Gaming Tray from the tray menu before starting
+UPPowerTray.exe. Existing settings are read automatically on first launch.
+Salve suas alterações e escolha Sair no menu da bandeja do Gaming Tray antes
+de abrir UPPowerTray.exe. A nova versão lê as configurações anteriores até
+você salvar as preferências na nova pasta.
+
+LANGUAGE / IDIOMA
+
+The interface starts in English. Choose English or Português at the top of
+the window, then click Save or Salvar to keep your choice. The tray menu
+follows your saved language. Windows supplies the original power plan names.
+
+A interface começa em inglês. Clique em Português no canto superior direito
+e depois em Salvar para guardar o idioma e atualizar o menu da bandeja.
+Os nomes dos planos e as caixas de diálogo do Windows seguem o sistema.
+
+COMO CONFIGURAR
+
+1. Abra o executável. Se ele já estiver rodando, a janela volta para a frente.
+2. Marque os planos que o clique esquerdo deve percorrer. Arraste pelos pontos
+   à esquerda para mudar a ordem. Pelo teclado, use Espaço para marcar e
+   Alt + seta para cima ou para baixo para reordenar.
+3. Clique no nome de um plano para editar seu ícone e a cor do fundo.
+   A opção multicolorida abre o seletor de cor personalizada. O selo Ativo
+   mostra o plano em uso, e a borda lilás mostra o plano em edição.
+4. Clique em Salvar. Cancelar, Esc ou o X descartam as edições e mantêm o
+   programa na bandeja. Editar e salvar não mudam o plano de energia ativo.
+
+A lista vem do próprio Windows. O programa não cria, apaga nem altera as
+definições de um plano. Se você adicionar ou renomear planos no Windows,
+feche e reabra a janela para atualizar a lista. As preferências ficam em
+%LOCALAPPDATA%\UPPowerTray\config.xml, separadas por usuário deste computador.
+
+NA BANDEJA, AO LADO DO RELÓGIO
+
+• Clique esquerdo avança para o próximo plano marcado e volta ao primeiro
+  depois do último. Se o plano atual estiver fora da sequência, começa pelo
+  primeiro. Com um único plano marcado, o clique ativa esse plano.
+• Clique duplo abre a janela sem trocar o plano. O clique simples aguarda o
+  intervalo de clique duplo configurado no Windows. Desative “Abrir janela
+  com dois cliques” para ter troca imediata com proteção contra clique duplo.
+• Clique direito permite ativar diretamente qualquer plano disponível,
+  inclusive os desmarcados, abrir a janela ou sair do programa.
+• O ícone acompanha mudanças externas de plano em até cinco segundos.
+  Ao sair do programa, o plano ativo é mantido.
+
+Na primeira execução, o programa tenta mostrar o ícone ao lado do relógio
+no Windows 11. Ele ajusta somente a entrada do próprio executável em
+HKCU\Control Panel\NotifyIconSettings quando não há escolha anterior.
+Se você ocultar o ícone depois, ele respeita a escolha nas próximas vezes.
+Esse recurso depende do Explorer e pode variar entre versões do Windows.
+No Windows 10 ou se o ícone estiver oculto, arraste-o da seta ^ para a área
+visível. Se o Windows bloquear uma troca, verifique as permissões da conta
+e as políticas de energia do computador.
+
+INICIAR COM O WINDOWS
+
+Em uma nova instalação, esta opção vem desligada. Quando marcada e salva,
+o UP PowerTray inicia só na bandeja ao entrar no Windows, usando --tray.
+O início automático é registrado para o usuário atual.
+
+Se a versão antiga já iniciava com o Windows ou se você moveu o executável,
+abra o UPPowerTray.exe na pasta definitiva e clique em Salvar com a opção
+marcada. Isso atualiza o caminho e ativa a inicialização silenciosa.
+
+Para remover, desmarque a opção, salve, escolha Sair pelo clique direito e
+apague o executável. Se quiser apagar as preferências, remova também o
+arquivo config.xml indicado acima.
+
+CÓDIGO-FONTE
+
+Com o programa encerrado, execute .\build.ps1 no PowerShell para recompilar.
+Os testes estão em .\tests\Run.ps1. Use .\tests\Run.ps1 -Tray para incluir
+a abertura e o fechamento das janelas de teste e os cliques simulados.
+Os testes não alteram o plano ativo nem a inicialização do Windows.
+Use -TestVisibility no Windows 11 para verificar o ícone temporário de teste.
